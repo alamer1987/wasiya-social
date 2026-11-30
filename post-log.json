@@ -2076,5 +2076,13 @@
     "hook": "الميراث مش بس فلوس",
     "telegram": "✅",
     "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-11-30T23:47",
+    "slot": 2,
+    "i": 33,
+    "hook": "الميراث مش بس فلوس",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
   }
 ]
