@@ -2108,5 +2108,13 @@
     "hook": "خصوصية للطرفين",
     "telegram": "✅",
     "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-12-02T14:21",
+    "slot": 2,
+    "i": 39,
+    "hook": "مفيش إعلانات ولا بيع بيانات",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
   }
 ]
