@@ -2116,5 +2116,13 @@
     "hook": "مفيش إعلانات ولا بيع بيانات",
     "telegram": "✅",
     "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-12-03T04:46",
+    "slot": 0,
+    "i": 40,
+    "hook": "من المتصفح مباشرة — من غير تطبيقات",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
   }
 ]
