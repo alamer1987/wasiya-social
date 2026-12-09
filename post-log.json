@@ -2260,5 +2260,13 @@
     "hook": "خزنة بتفتح لأهلها… وبس",
     "telegram": "✅",
     "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-12-09T18:46",
+    "slot": 2,
+    "i": 14,
+    "hook": "الهدية الأخيرة… كلمة توصل",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
   }
 ]
