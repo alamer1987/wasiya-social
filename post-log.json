@@ -2308,5 +2308,13 @@
     "hook": "ذكرياتك تستاهل حارس",
     "telegram": "✅",
     "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-12-11T21:49",
+    "slot": 2,
+    "i": 20,
+    "hook": "الأمانة تُؤدّى لأهلها",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
   }
 ]
