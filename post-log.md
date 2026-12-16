@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-16T23:22 | المغرب | 36 | قرينك يعرف كلمات سر البنك؟ بجد؟ | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-16T20:08 | المغرب | 36 | قرينك يعرف كلمات سر البنك؟ بجد؟ | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-16T15:53 | المغرب | 36 | قرينك يعرف كلمات سر البنك؟ بجد؟ | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-16T07:56 | الصبح | 34 | الميراث مش بس فلوس | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-07T20:24 | المغرب | 12 | الوصية بتتسلم بس بعد تلات طبقات  | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-07T16:10 | المغرب | 12 | الوصية بتتسلم بس بعد تلات طبقات  | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-07T10:03 | الظهر | 11 | تشفير من الطراز العسكري | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-06T18:58 | المغرب | 9 | مفتاح الحياة: بيسألوا عليك… بس | ✅ | ❌ Request failed with code 402 | - | - |
