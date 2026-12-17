@@ -1,13 +1,5 @@
 [
   {
-    "t": "2026-09-07T20:24",
-    "slot": 2,
-    "i": 11,
-    "hook": "الوصية بتتسلم بس بعد تلات طبقات تأكيد",
-    "telegram": "✅",
-    "x": "❌ Request failed with code 402"
-  },
-  {
     "t": "2026-09-08T09:29",
     "slot": 1,
     "i": 13,
@@ -2393,6 +2385,14 @@
   },
   {
     "t": "2026-12-17T16:59",
+    "slot": 2,
+    "i": 38,
+    "hook": "خصوصية للطرفين",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-12-17T21:00",
     "slot": 2,
     "i": 38,
     "hook": "خصوصية للطرفين",
