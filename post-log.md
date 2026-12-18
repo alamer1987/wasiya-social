@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-18T11:03 | الظهر | 41 | من المتصفح مباشرة — من غير تطبيق | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-17T21:00 | المغرب | 39 | خصوصية للطرفين | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-17T16:59 | المغرب | 39 | خصوصية للطرفين | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-17T11:31 | الظهر | 38 | تلات طبقات قبل التسليم… بالتفصيل | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-09T09:31 | الظهر | 17 | في ناس بتحبك… خليها تلاقيك في كل | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-08T19:47 | المغرب | 15 | الهدية الأخيرة… كلمة توصل | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-08T14:48 | المغرب | 15 | الهدية الأخيرة… كلمة توصل | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-08T09:29 | الظهر | 14 | 10 دقايق تنظيم… وارتياح لسنين | ✅ | ❌ Request failed with code 402 | - | - |
