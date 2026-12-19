@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-19T20:09 | المغرب | 45 | ابدأ برسالة واحدة بس | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-19T15:38 | المغرب | 45 | ابدأ برسالة واحدة بس | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-19T10:33 | الظهر | 44 | وصية… من الآخر: راحة بال | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-18T21:00 | المغرب | 42 | جرّب سيناريو التسليم بإيدك | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-10T19:29 | المغرب | 21 | الأمانة تُؤدّى لأهلها | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-10T14:41 | المغرب | 21 | الأمانة تُؤدّى لأهلها | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-10T09:30 | الظهر | 20 | ذكرياتك تستاهل حارس | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-09T19:38 | المغرب | 18 | ورقة في درج… ولا أمانة رقمية موث | ✅ | ❌ Request failed with code 402 | - | - |
