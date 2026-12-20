@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-20T20:30 | المغرب | 2 | إرثك الرقمي أغلى مما تتخيل | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-20T15:54 | المغرب | 2 | إرثك الرقمي أغلى مما تتخيل | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-20T10:40 | الظهر | 1 | لو رحلت فجأة… مين يوصل كلمات سرّ | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-19T20:09 | المغرب | 45 | ابدأ برسالة واحدة بس | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-11T19:30 | المغرب | 24 | سايب حسرة… ولا سايب أمانة؟ | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-11T14:40 | المغرب | 24 | سايب حسرة… ولا سايب أمانة؟ | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-11T09:28 | الظهر | 23 | الاستعداد مش تشاؤم… ده رحمة | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-10T19:29 | المغرب | 21 | الأمانة تُؤدّى لأهلها | ✅ | ❌ Request failed with code 402 | - | - |
