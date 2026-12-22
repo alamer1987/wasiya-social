@@ -1,13 +1,5 @@
 [
   {
-    "t": "2026-09-12T19:05",
-    "slot": 2,
-    "i": 26,
-    "hook": "كام حساب لي إيدك على النت؟ بصراحة؟",
-    "telegram": "✅",
-    "x": "❌ Request failed with code 402"
-  },
-  {
     "t": "2026-09-13T10:06",
     "slot": 1,
     "i": 28,
@@ -2393,6 +2385,14 @@
   },
   {
     "t": "2026-12-22T17:46",
+    "slot": 2,
+    "i": 7,
+    "hook": "مين له حق يعرف أسرارك لو مش موجود؟",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-12-22T21:51",
     "slot": 2,
     "i": 7,
     "hook": "مين له حق يعرف أسرارك لو مش موجود؟",
