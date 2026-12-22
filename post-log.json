@@ -1,13 +1,5 @@
 [
   {
-    "t": "2026-09-12T09:09",
-    "slot": 1,
-    "i": 25,
-    "hook": "سياسات الشركات: حسابك يتعطب بعد رحيلك",
-    "telegram": "✅",
-    "x": "❌ Request failed with code 402"
-  },
-  {
     "t": "2026-09-12T13:48",
     "slot": 1,
     "i": 25,
@@ -2396,6 +2388,14 @@
     "slot": 2,
     "i": 4,
     "hook": "70% من حياتنا بقيت رقمية… والوصية لسه ورقة في درج؟",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-12-22T12:30",
+    "slot": 1,
+    "i": 6,
+    "hook": "أسرارك الرقمية محتاجة أمين",
     "telegram": "✅",
     "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
   }
