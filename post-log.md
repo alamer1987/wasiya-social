@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-23T12:05 | الظهر | 10 | شاهديك هم اللي بيأكدوا | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-22T21:51 | المغرب | 8 | مين له حق يعرف أسرارك لو مش موجو | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-22T17:46 | المغرب | 8 | مين له حق يعرف أسرارك لو مش موجو | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-22T12:30 | الظهر | 7 | أسرارك الرقمية محتاجة أمين | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-14T10:29 | الظهر | 32 | اعرف فكرة «وصية» في دقيقتين | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-13T19:15 | المغرب | 30 | مصري ومش معاك كارت بنكي؟ اتحلّت | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-13T14:43 | المغرب | 30 | مصري ومش معاك كارت بنكي؟ اتحلّت | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-13T10:06 | الظهر | 29 | جرّب «وصية» مجانًا — من غير كارت | ✅ | ❌ Request failed with code 402 | - | - |
