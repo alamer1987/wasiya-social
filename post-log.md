@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-26T16:42 | المغرب | 20 | ذكرياتك تستاهل حارس | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-26T11:31 | الظهر | 19 | الوصية مش عن الرحيل… دي رحمة بمن | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-25T21:53 | المغرب | 17 | في ناس بتحبك… خليها تلاقيك في كل | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-25T17:25 | المغرب | 17 | في ناس بتحبك… خليها تلاقيك في كل | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-17T15:21 | المغرب | 42 | جرّب سيناريو التسليم بإيدك | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-17T09:54 | الظهر | 41 | من المتصفح مباشرة — من غير تطبيق | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-16T19:55 | المغرب | 39 | خصوصية للطرفين | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-16T15:12 | المغرب | 39 | خصوصية للطرفين | ✅ | ❌ Request failed with code 402 | - | - |
