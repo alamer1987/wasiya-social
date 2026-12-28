@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-28T21:14 | المغرب | 26 | سياسات الشركات: حسابك يتعطب بعد  | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-28T14:00 | المغرب | 26 | سياسات الشركات: حسابك يتعطب بعد  | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-27T21:19 | المغرب | 23 | الاستعداد مش تشاؤم… ده رحمة | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-27T17:09 | المغرب | 23 | الاستعداد مش تشاؤم… ده رحمة | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-19T14:02 | المغرب | 2 | إرثك الرقمي أغلى مما تتخيل | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-19T09:19 | الظهر | 1 | لو رحلت فجأة… مين يوصل كلمات سرّ | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-18T19:29 | المغرب | 45 | ابدأ برسالة واحدة بس | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-18T14:41 | المغرب | 45 | ابدأ برسالة واحدة بس | ✅ | ❌ Request failed with code 402 | - | - |
