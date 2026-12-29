@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-29T13:24 | الظهر | 28 | موبايلك بقى خزنة… والخزنة محتاجة | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-29T00:53 | الصبح | 27 | كام حساب لي إيدك على النت؟ بصراح | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-28T21:14 | المغرب | 26 | سياسات الشركات: حسابك يتعطب بعد  | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-28T14:00 | المغرب | 26 | سياسات الشركات: حسابك يتعطب بعد  | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-20T09:41 | الظهر | 4 | أسرارك في دماغك بس؟ دي مش أمانة… | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-19T19:14 | المغرب | 2 | إرثك الرقمي أغلى مما تتخيل | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-19T14:02 | المغرب | 2 | إرثك الرقمي أغلى مما تتخيل | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-19T09:19 | الظهر | 1 | لو رحلت فجأة… مين يوصل كلمات سرّ | ✅ | ❌ Request failed with code 402 | - | - |
