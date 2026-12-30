@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-30T22:42 | المغرب | 32 | اعرف فكرة «وصية» في دقيقتين | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-30T18:10 | المغرب | 32 | اعرف فكرة «وصية» في دقيقتين | ❌ fetch failed | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-30T12:39 | الظهر | 31 | اربط حياتك الرقمية… وارتيح | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-29T22:38 | المغرب | 29 | جرّب «وصية» مجانًا — من غير كارت | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-21T20:55 | المغرب | 8 | مين له حق يعرف أسرارك لو مش موجو | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-21T16:41 | المغرب | 8 | مين له حق يعرف أسرارك لو مش موجو | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-21T10:34 | الظهر | 7 | أسرارك الرقمية محتاجة أمين | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-20T19:19 | المغرب | 5 | 70% من حياتنا بقيت رقمية… والوصي | ✅ | ❌ Request failed with code 402 | - | - |
