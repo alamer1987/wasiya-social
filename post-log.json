@@ -1,13 +1,5 @@
 [
   {
-    "t": "2026-09-20T09:41",
-    "slot": 1,
-    "i": 3,
-    "hook": "أسرارك في دماغك بس؟ دي مش أمانة… دي مخاطرة",
-    "telegram": "✅",
-    "x": "❌ Request failed with code 402"
-  },
-  {
     "t": "2026-09-20T14:22",
     "slot": 2,
     "i": 4,
@@ -2396,6 +2388,14 @@
     "slot": 2,
     "i": 28,
     "hook": "جرّب «وصية» مجانًا — من غير كارت بنكي",
+    "telegram": "✅",
+    "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
+  },
+  {
+    "t": "2026-12-30T12:39",
+    "slot": 1,
+    "i": 30,
+    "hook": "اربط حياتك الرقمية… وارتيح",
     "telegram": "✅",
     "x": "❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted)"
   }
