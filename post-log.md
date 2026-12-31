@@ -2,6 +2,7 @@
 
 | التوقيت UTC | الفترة | البوست | العنوان | تليجرام | X | فيسبوك | انستجرام |
 |---|---|---|---|---|---|---|---|
+| 2026-12-31T22:32 | المغرب | 35 | التخطيط للطوارئ حكمة | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-31T18:18 | المغرب | 35 | التخطيط للطوارئ حكمة | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-31T12:56 | الظهر | 34 | الميراث مش بس فلوس | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
 | 2026-12-30T22:42 | المغرب | 32 | اعرف فكرة «وصية» في دقيقتين | ✅ | ❌ Request failed with code 402 - Payment Required: credits depleted (see https://api.x.com/2/problems/credits-depleted) | - | - |
@@ -301,4 +302,3 @@
 | 2026-09-22T20:04 | المغرب | 11 | تشفير من الطراز العسكري | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-22T15:12 | المغرب | 11 | تشفير من الطراز العسكري | ✅ | ❌ Request failed with code 402 | - | - |
 | 2026-09-22T09:46 | الظهر | 10 | شاهديك هم اللي بيأكدوا | ✅ | ❌ Request failed with code 402 | - | - |
-| 2026-09-21T20:55 | المغرب | 8 | مين له حق يعرف أسرارك لو مش موجو | ✅ | ❌ Request failed with code 402 | - | - |
